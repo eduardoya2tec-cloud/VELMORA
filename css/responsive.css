@@ -1,0 +1,415 @@
+@media (max-width: 1100px) {
+    .lateral {
+        padding-inline: 12px;
+    }
+
+    .portada-texto {
+        padding: 19px;
+        gap: 12px;
+    }
+
+    .boton-primario {
+        padding-inline: 13px;
+        gap: 10px;
+    }
+
+    .tarjeta-texto {
+        padding: 12px;
+    }
+
+    .tarjeta-texto h3 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 850px) {
+    body {
+        grid-template-rows: 64px auto minmax(0, 1fr) auto;
+    }
+
+    .encabezado {
+        padding: 0 17px;
+    }
+
+    .navegacion {
+        gap: 15px;
+    }
+
+    .lateral-admin {
+        padding-top: 15px;
+    }
+
+    .contenido {
+        padding: 20px;
+    }
+
+    .portada-imagen {
+        height: clamp(210px, 31vh, 330px);
+    }
+}
+
+@media (max-width: 580px) {
+    .encabezado {
+        padding-inline: 13px;
+        gap: 8px;
+    }
+
+    .encabezado-marca {
+        gap: 8px;
+    }
+
+    .boton-menu {
+        padding: 8px;
+        min-width: 44px;
+    }
+
+    .boton-menu span {
+        display: none;
+    }
+
+    .marca {
+        gap: 8px;
+    }
+
+    .marca img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .marca-nombre {
+        font-size: 18px;
+        letter-spacing: .15em;
+    }
+
+    .marca-lema {
+        font-size: 7px;
+        letter-spacing: .12em;
+    }
+
+    .encabezado-acciones {
+        gap: 8px;
+    }
+
+    .accion-header {
+        font-size: 10px;
+        gap: 4px;
+        flex-direction: column;
+        padding: 5px 0;
+        line-height: 1.15;
+    }
+
+    .accion-header svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .perfil-header {
+        padding-left: 8px;
+    }
+
+    .contenido {
+        padding: 15px 14px 24px;
+    }
+
+    .ruta {
+        margin-bottom: 12px;
+    }
+
+    .portada-texto {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px 16px;
+        gap: 17px;
+    }
+
+    .portada-texto h1 {
+        font-size: 34px;
+    }
+
+    .portada-imagen {
+        height: 225px;
+    }
+
+    .seccion {
+        margin-top: 27px;
+    }
+
+    .seccion-cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .rejilla-divisiones {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .tarjeta-division>img {
+        height: 260px;
+    }
+
+    .tarjeta-texto {
+        padding: 17px;
+    }
+
+    .indicadores strong {
+        font-size: 32px;
+    }
+
+    .indicadores span {
+        font-size: 10px;
+    }
+
+    .historia {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-marca {
+        padding: 24px;
+    }
+
+    .historia-texto {
+        padding: 19px;
+    }
+
+    .barra-estado {
+        padding-inline: 13px;
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 360px) {
+    .marca-nombre {
+        font-size: 17px;
+    }
+
+    .marca-lema {
+        font-size: 6px;
+    }
+
+    .encabezado-acciones {
+        gap: 7px;
+    }
+
+    .perfil-header {
+        padding-left: 7px;
+    }
+
+    .portada-texto h1 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 380px) {
+    .marca img {
+        display: none;
+    }
+
+    .encabezado {
+        padding-inline: 9px;
+    }
+
+    .marca-nombre {
+        font-size: 17px;
+    }
+
+    #regresar-publica {
+        max-width: 85px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1150px) {
+    .filtros-catalogo {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .rejilla-catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detalle-editorial,
+    .detalle-prenda {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 580px) {
+
+    .rejilla-catalogo,
+    .detalle-editorial,
+    .detalle-prenda {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .filtros-catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .filtros-catalogo>div:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .tarjeta-catalogo>img {
+        height: auto;
+    }
+
+    .galeria-controles button {
+        padding-inline: 10px;
+    }
+}
+
+@media (max-width: 1150px) {
+    .filtros-prendas {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 580px) {
+    .filtros-prendas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+
+    .perfil-selector,
+    .registros-perfil {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .perfil-selector {
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .perfil-pestanas {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .perfil-pestanas button {
+        padding: 8px;
+    }
+
+    .registro-perfil {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 580px) {
+    .vista-perfil .vista-intro {
+        padding: 18px;
+    }
+
+    .vista-perfil .vista-intro h1 {
+        font-size: 32px;
+    }
+
+    .perfil-selector {
+        margin-top: 14px;
+        gap: 12px;
+    }
+
+    .perfil-pestanas {
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+}
+
+@media(max-width:1024px) {
+
+    .admin-indicadores,
+    .admin-enlaces {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width:650px) {
+
+    .admin-form-grid,
+    .admin-detalle,
+    .admin-enlaces {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-filtros>div,
+    .admin-filtros>button {
+        flex: 1 1 100%;
+    }
+
+    .admin-tabla thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .admin-tabla,
+    .admin-tabla tbody,
+    .admin-tabla tr,
+    .admin-tabla td {
+        display: block;
+        width: 100%;
+    }
+
+    .admin-tabla tr {
+        border: 1px solid var(--borde);
+        margin-bottom: 12px;
+        padding: 8px;
+        background: var(--fondo);
+    }
+
+    .admin-tabla td {
+        display: grid;
+        grid-template-columns: minmax(75px, 32%) minmax(0, 1fr);
+        gap: 8px;
+        padding: 8px 4px;
+    }
+
+    .admin-tabla td::before {
+        content: attr(data-etiqueta);
+        color: #D6BC85;
+        font-size: 11px;
+    }
+
+    .admin-tabla .admin-acciones-celda {
+        display: block;
+    }
+
+    .admin-tabla .admin-acciones {
+        min-width: 0;
+    }
+
+    .admin-indicadores>div {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 900px) {
+    .video-pasarela {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .barra-estado {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        padding: 10px 16px;
+    }
+
+    .control-musica {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 640px) { .barra-estado { flex-wrap: nowrap; justify-content: space-between; padding: 6px 12px; min-height: 48px; } .pie-marca, .control-musica>span { display: none; } .control-musica { width: auto; } .boton-musica { min-height: 40px; } }

@@ -1,0 +1,141 @@
+:root {
+    --fondo: #101010;
+    --panel: #171514;
+    --dorado: #C5A46C;
+    --marfil: #F8F5ED;
+    --gris: #858585;
+    --texto-secundario: #C3BCB0;
+    --borde: #3E352A;
+    --fuente-titulos: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --fuente-texto: Montserrat, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--marfil);
+    font-family: var(--fuente-texto);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--fuente-titulos);
+    font-weight: 400;
+    line-height: 1.12;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    color: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+button,
+a,
+input {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+    outline: 2px solid #E4C78D;
+    outline-offset: 4px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.saltar {
+    position: fixed;
+    z-index: 20;
+    top: 8px;
+    left: 12px;
+    padding: 10px 16px;
+    background: var(--marfil);
+    color: var(--fondo);
+    transform: translateY(-160%);
+}
+
+.saltar:focus {
+    transform: translateY(0);
+}
+
+.sobrelinea {
+    color: var(--dorado);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+.boton-primario {
+    border: 1px solid var(--dorado);
+    background: var(--dorado);
+    color: #101010;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 13px 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    min-height: 44px;
+}
+
+.boton-primario:not(:disabled):hover {
+    background: #d2b782;
+}
+
+.enlace-visual {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    border: 0;
+    background: transparent;
+    padding: 5px 0;
+    color: #D6BC85;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.enlace-visual:not(:disabled):hover {
+    color: var(--marfil);
+}

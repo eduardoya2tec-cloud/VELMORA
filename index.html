@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="VELMORA, casa de alta costura de gala, novias y quinceañeras. Diseño, confección y atención personalizada.">
+    <title>VELMORA | Inicio</title>
+    <link rel="icon" href="recursos/imagenes/marca/monograma.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/atelier.css">
+    <link rel="stylesheet" href="css/editorial.css">
+    <link rel="stylesheet" href="css/citas.css">
+    <link rel="stylesheet" href="css/advisor.css">
+</head>
+
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="encabezado">
+        <div class="encabezado-marca">
+            <button class="boton-menu" id="abrir-menu" type="button" aria-label="Abrir menú"
+                aria-controls="menu-lateral" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M4 6h16M4 12h16M4 18h16" />
+                </svg><span>Menú</span></button>
+            <div class="marca">
+                <img src="recursos/imagenes/marca/monograma.svg" alt="" width="38" height="38">
+                <div><span class="marca-nombre">VELMORA</span><span class="marca-lema">LUXURY FASHION HOUSE</span></div>
+            </div>
+        </div>
+        <div class="encabezado-acciones" id="acciones-publicas">
+            <button class="accion-header" type="button" data-vista="perfil" data-seccion="favoritos"><svg
+                    aria-hidden="true" viewBox="0 0 24 24">
+                    <path
+                        d="M20.8 8.6c0 4.2-8.8 9.5-8.8 9.5s-8.8-5.3-8.8-9.5A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.5Z" />
+                </svg><span>Favoritos <span id="contador-favoritos" class="contador-favoritos">—</span></span></button>
+            <button class="accion-header perfil-header" type="button" data-vista="perfil"><svg aria-hidden="true"
+                    viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="3.5" />
+                    <path d="M5 20v-2a7 7 0 0 1 14 0v2" />
+                </svg><span>Mi perfil</span></button>
+        </div>
+        <button class="accion-header" id="regresar-publica" type="button" data-vista="volver-publica" hidden>Volver a
+            VELMORA</button>
+    </header>
+    <p id="aviso-global" role="status" aria-live="polite"></p>
+    <div class="distribucion">
+        <dialog class="lateral" id="menu-lateral" aria-labelledby="titulo-menu">
+            <div class="menu-cabecera">
+                <div>
+                    <p class="sobrelinea">VELMORA</p>
+                    <h2 id="titulo-menu">Navegación</h2>
+                </div><button class="cerrar-menu" id="cerrar-menu" type="button" aria-label="Cerrar menú" autofocus><svg
+                        aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="m6 6 12 12M18 6 6 18" />
+                    </svg></button>
+            </div>
+            <div id="menu-publico" class="menu-area">
+                <nav aria-label="Navegación principal" class="navegacion">
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">La casa</p>
+                        <button class="opcion activa" data-vista="inicio" type="button" aria-current="page"><svg
+                                aria-hidden="true" viewBox="0 0 24 24">
+                                <path d="m3 10 9-7 9 7v10h-6v-6H9v6H3Z" />
+                            </svg>Inicio</button>
+                    </div>
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">Universo couture</p>
+                        <button class="opcion" data-vista="colecciones" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="7" height="7" rx="1" />
+                                <rect x="14" y="3" width="7" height="7" rx="1" />
+                                <rect x="3" y="14" width="7" height="7" rx="1" />
+                                <rect x="14" y="14" width="7" height="7" rx="1" />
+                            </svg>Colecciones</button>
+                        <button class="opcion" data-vista="gala" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z" />
+                            </svg>Gala</button>
+                        <button class="opcion" data-vista="novias" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <path d="m3 9 4-5h10l4 5-9 12Z M3 9h18M7 4l5 17 5-17" />
+                            </svg>Novias</button>
+                        <button class="opcion" data-vista="quinceaneras" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <path d="m3 6 5 5 4-7 4 7 5-5-3 12H6Z M6 21h12" />
+                            </svg>Quinceañeras</button>
+                    </div>
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">Arte y creación</p>
+                        <button class="opcion" data-vista="atelier" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M12 3a9 9 0 1 0 0 18h2a2 2 0 0 0 1-3.7c-1.2-.8-.6-2.8 1-2.8h2A4 4 0 0 0 22 10c0-4-4.5-7-10-7Z" />
+                                <path d="M7 10h.01M10 6.5h.01M15 7h.01M18 10h.01" stroke-width="3" />
+                            </svg>Atelier</button>
+                        <button class="opcion" data-vista="tecnicas" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <circle cx="6" cy="6" r="3" />
+                                <circle cx="6" cy="18" r="3" />
+                                <path d="m8 8 13 13M8 16 21 3" />
+                            </svg>Arte y confección</button>
+                        <button class="opcion" data-vista="pasarelas" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M7 3v4m10-4v4M3 10h18" />
+                            </svg>Pasarelas</button>
+                        <button class="opcion" data-vista="revista" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <path d="M12 6C9 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2Zm0 0v15" />
+                            </svg>Revista</button>
+                    </div>
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">Experiencia privada</p>
+                        <button class="opcion" data-vista="citas" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5" />
+                            </svg>Citas</button>
+                        <button class="opcion" data-vista="perfil" type="button"><svg aria-hidden="true"
+                                viewBox="0 0 24 24">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
+                            </svg>Mi perfil</button>
+                    </div>
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">Asesor personalizado</p><button class="opcion" data-vista="advisor"
+                            type="button"><svg aria-hidden="true" viewBox="0 0 24 24">
+                                <path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z" />
+                            </svg>Velmora Advisor</button>
+                    </div>
+                </nav>
+                <div class="lateral-admin">
+                    <button class="opcion admin" data-vista="administracion" type="button"><svg aria-hidden="true"
+                            viewBox="0 0 24 24">
+                            <path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z" />
+                            <path d="m9 12 2 2 4-4" />
+                        </svg>Administración</button>
+                    <p>Acceso interno</p>
+                </div>
+            </div>
+            <div id="menu-admin" class="menu-area" hidden>
+                <nav class="navegacion" aria-label="Navegación administrativa">
+                    <div class="grupo-menu">
+                        <p class="grupo-titulo">Backstage</p>
+                        <button class="opcion" type="button" data-vista="administracion">Resumen</button>
+                        <button class="opcion" type="button" data-vista="admin-prendas">Prendas</button>
+                        <button class="opcion" type="button" data-vista="admin-colecciones">Colecciones</button>
+                        <button class="opcion" type="button" data-vista="admin-clientes">Clientes</button>
+                        <button class="opcion" type="button" data-vista="admin-citas">Citas</button>
+                        <button class="opcion" type="button" data-vista="admin-cotizaciones">Cotizaciones</button>
+                        <button class="opcion" type="button" data-vista="admin-encargos">Encargos</button>
+                        <button class="opcion" type="button" data-vista="admin-contenido">Contenido editorial</button>
+                        <button class="opcion" type="button" data-vista="admin-datos">Gestión de datos</button>
+                    </div>
+                </nav>
+                <div class="lateral-admin"><button class="opcion admin" type="button" data-vista="volver-publica">Volver
+                        a VELMORA</button>
+                    <p>Panel interno de administración</p>
+                </div>
+            </div>
+        </dialog>
+        <main id="contenido" class="contenido" tabindex="-1">
+            <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Inicio</span></div>
+            <section class="portada" aria-labelledby="titulo-inicio">
+                <div class="portada-imagen"><img src="recursos/imagenes/inicio/portada.webp"
+                        alt="Selección de vestidos de gala, novia y quinceañera"
+                        width="1440" height="440"><span class="portada-etiqueta">ATELIER · EST. 2026</span></div>
+                <div class="portada-texto">
+                    <div>
+                        <p class="sobrelinea">La esencia de la alta costura</p>
+                        <h1 id="titulo-inicio">Diseñamos momentos <em>inolvidables.</em></h1>
+                        <p>Creaciones únicas para los instantes que merecen permanecer.</p>
+                    </div>
+                    <button class="boton-primario" data-vista="colecciones" type="button">Explorar colecciones <span
+                            aria-hidden="true">→</span></button>
+                </div>
+            </section>
+            <section class="seccion divisiones" aria-labelledby="titulo-divisiones">
+                <div class="seccion-cabecera">
+                    <div>
+                        <p class="sobrelinea">Universo Velmora</p>
+                        <h2 id="titulo-divisiones">Tres formas de ser extraordinaria</h2>
+                    </div>
+                    <p>Gala · Novias · XV años</p>
+                </div>
+                <div class="rejilla-divisiones">
+                    <article class="tarjeta-division"><img decoding="async" loading="lazy"
+                            src="recursos/imagenes/inicio/gala.webp" alt="Modelo luciendo un vestido de gala verde esmeralda"
+                            width="600" height="360">
+                        <div class="tarjeta-texto"><span class="numero-division">01 / HAUTE COUTURE</span>
+                            <h3>Gala</h3>
+                            <p>Presencia que deja huella.</p><button class="enlace-visual" data-vista="gala"
+                                type="button">Descubrir <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+                    <article class="tarjeta-division"><img decoding="async" loading="lazy"
+                            src="recursos/imagenes/inicio/novias.webp" alt="Modelo con vestido de novia marfil"
+                            width="600" height="360">
+                        <div class="tarjeta-texto"><span class="numero-division">02 / BRIDAL COUTURE</span>
+                            <h3>Novias</h3>
+                            <p>El comienzo de una historia.</p><button class="enlace-visual" data-vista="novias"
+                                type="button">Descubrir <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+                    <article class="tarjeta-division"><img decoding="async" loading="lazy"
+                            src="recursos/imagenes/inicio/quinceaneras.webp"
+                            alt="Modelo con vestido de quinceañera rosa" width="600" height="360">
+                        <div class="tarjeta-texto"><span class="numero-division">03 / QUINCEAÑERA COUTURE</span>
+                            <h3>Quinceañeras</h3>
+                            <p>Un momento para brillar.</p><button class="enlace-visual" data-vista="quinceaneras"
+                                type="button">Descubrir <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="seccion destacados" aria-labelledby="titulo-destacados">
+                <div class="seccion-cabecera">
+                    <div>
+                        <p class="sobrelinea">Selección de la casa</p>
+                        <h2 id="titulo-destacados">Diseños destacados</h2>
+                    </div>
+                </div>
+                <div class="rejilla-catalogo" data-destacados></div>
+                <p class="aviso-previo" data-aviso-destacados role="status">Cargando diseños destacados…</p>
+            </section>
+            <section class="advisor-inicio" aria-labelledby="titulo-advisor-inicio">
+                <div>
+                    <p class="sobrelinea">Encuentra tu diseño</p>
+                    <h2 id="titulo-advisor-inicio">Velmora Advisor</h2>
+                    <p>Cuéntanos tus preferencias y descubre las prendas que mejor se ajustan a tu presupuesto.</p>
+                </div><button class="boton-primario" type="button" data-vista="advisor">Encontrar mi diseño</button>
+            </section>
+            <section class="seccion historia" aria-labelledby="titulo-historia">
+                <div class="historia-marca"><img decoding="async" loading="lazy" src="recursos/imagenes/marca/logo.svg"
+                        alt="VELMORA Luxury Fashion House" width="240" height="110"></div>
+                <div class="historia-texto">
+                    <p class="sobrelinea">Nuestra identidad</p>
+                    <h2 id="titulo-historia">El arte de crear para ti</h2>
+                    <p>VELMORA es una casa de alta costura mexicana dedicada a transformar ideas, emociones y
+                        momentos especiales en creaciones únicas. Combinamos confección artesanal, atención personalizada y una visión contemporánea del lujo.</p>
+                    <h3>Nuestra filosofía</h3>
+                    <p>Cada prenda debe expresar la identidad de quien la utiliza. La exclusividad nace de la atención
+                        al detalle, la calidad de los materiales y la libertad creativa.</p>
+                    <p class="firma">Adrián Laurent <span>Director creativo</span></p>
+                </div>
+            </section>
+            <p class="nota-prototipo" data-estado-datos role="status">Cargando registros…</p>
+        </main>
+    </div>
+    <audio id="audio-ambiente" loop preload="auto">
+        <source src="recursos/velmora-ambiente.mp3" type="audio/mpeg">
+    </audio>
+    <footer class="barra-estado">
+        <p id="estado-vista" role="status">Vista actual: <strong>Inicio</strong></p>
+        <div class="pie-marca">VELMORA</div>
+        <div class="control-musica">
+            <span>Ambiente</span>
+            <button type="button" class="boton-musica" id="toggle-musica" aria-pressed="false">Música <strong data-musica-estado>OFF</strong></button>
+        </div>
+    </footer>
+    <template id="plantilla-vista">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span data-campo="ruta"></span></div>
+        <section class="vista-preliminar" aria-labelledby="titulo-vista">
+            <div class="vista-intro">
+                <p class="sobrelinea" data-campo="grupo"></p>
+                <h1 id="titulo-vista" data-campo="titulo"></h1>
+                <p data-campo="descripcion"></p>
+            </div>
+            <div class="vista-panel">
+                <p class="sobrelinea">Próximamente</p>
+                <h2 data-campo="subtitulo"></h2>
+                <p data-campo="detalle"></p>
+                <div class="vista-acciones" data-campo="acciones"></div>
+            </div>
+        </section>
+    </template>
+    <template id="plantilla-advisor">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Advisor</span></div>
+        <section class="vista-colecciones vista-advisor" aria-labelledby="titulo-advisor">
+            <div class="vista-intro">
+                <p class="sobrelinea">Asesor personalizado</p>
+                <h1 id="titulo-advisor">Velmora Advisor</h1>
+                <p>Encuentra diseños de alta costura que se adapten a tu evento, presupuesto y preferencias.</p>
+                <p data-advisor-cliente class="advisor-nota"></p>
+            </div>
+            <form class="filtros-catalogo filtros-advisor">
+                <div><label for="advisor-division">Tipo de evento *</label><select name="division" id="advisor-division"
+                        required>
+                        <option value="Gala">Gala</option>
+                        <option value="Novia">Boda</option>
+                        <option value="XV">XV años</option>
+                    </select></div>
+                <div><label for="advisor-presupuesto">Presupuesto máximo (MXN) *</label><input id="advisor-presupuesto"
+                        name="presupuesto" type="number" min="0.01" step="0.01" required placeholder="30000"></div>
+                <div><label for="advisor-categoria">Ocasión / categoría</label><select id="advisor-categoria"
+                        name="categoria"></select></div>
+                <div><label for="advisor-color">Color</label><select id="advisor-color" name="color"></select></div>
+                <div><label for="advisor-silueta">Estilo / silueta</label><select id="advisor-silueta"
+                        name="silueta"></select></div>
+                <div><label for="advisor-material">Tejido</label><select id="advisor-material" name="material"></select>
+                </div>
+                <div><label for="advisor-tematica">Temática XV</label><select id="advisor-tematica"
+                        name="tematica"></select></div>
+                <div><label for="advisor-disponibilidad">Disponibilidad</label><select id="advisor-disponibilidad"
+                        name="disponibilidad"></select></div>
+                <div class="advisor-controles"><button type="submit" class="boton-primario">Recomendar
+                        diseños</button><button type="button" class="boton-secundario" data-advisor-limpiar>Limpiar
+                        preferencias</button></div>
+            </form>
+            <details class="advisor-metodo">
+                <summary>¿Cómo calculamos la compatibilidad?</summary>
+                <p>Primero descartamos diseños inactivos, de otra división o fuera del presupuesto base. Cada
+                    preferencia seleccionada suma puntos si coincide: color 30, silueta 25, tejido 20, categoría 15,
+                    temática XV 10 y disponibilidad 10. Dividimos los puntos obtenidos entre el máximo de las
+                    preferencias seleccionadas y multiplicamos por 100. Si no eliges preferencias, el 100% solo indica
+                    cumplimiento de los requisitos básicos. En empate, recomendamos primero el menor precio. Los ajustes
+                    de Atelier pueden incrementar el total.</p>
+            </details>
+            <h2 class="advisor-titulo-resultados">Tus recomendaciones</h2>
+            <p class="resultado-catalogo" data-advisor-aviso role="status" aria-live="polite"></p>
+            <div class="rejilla-catalogo" data-advisor-listado></div>
+        </section>
+    </template>
+    <template id="plantilla-advisor-puntuacion">
+        <div class="advisor-puntuacion">
+            <div class="advisor-marcador"><span>Compatibilidad</span><strong data-porcentaje></strong></div><progress
+                max="100" value="0"></progress>
+            <p data-puntos></p>
+            <p data-margen></p>
+            <details>
+                <summary>Ver explicación</summary>
+                <ul></ul>
+            </details>
+        </div>
+    </template>
+    <template id="plantilla-atelier">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Atelier</span></div>
+        <section class="vista-colecciones vista-atelier" aria-labelledby="titulo-atelier">
+            <div class="vista-intro">
+                <p class="sobrelinea">Arte y creación</p>
+                <h1 id="titulo-atelier">Atelier</h1>
+                <p>Diseña una prenda única, transforma tus ideas en un boceto y conserva tu cotización.</p>
+            </div>
+            <div class="atelier-contexto">
+                <div>
+                    <p class="sobrelinea">Proyecto de diseño</p>
+                    <h2 data-base-atelier></h2>
+                    <p data-cliente-atelier></p>
+                </div><button class="boton-secundario" type="button" data-reiniciar>Reiniciar desde cero</button>
+            </div>
+            <p data-aviso-atelier role="status" aria-live="polite"></p>
+            <ol class="atelier-pasos" aria-label="Progreso del configurador"></ol>
+            <div class="atelier-layout">
+                <section class="atelier-panel" aria-labelledby="atelier-titulo-paso">
+                    <p class="sobrelinea" data-paso-numero></p>
+                    <h2 id="atelier-titulo-paso" tabindex="-1"></h2>
+                    <div class="atelier-precio-rapido">
+                        <div><span>Total estimado</span><strong data-total-rapido role="status">—</strong></div><button
+                            class="enlace-visual" type="button" data-ver-boceto>Ver boceto y desglose</button>
+                    </div>
+                    <form data-form-atelier novalidate>
+                        <div data-campos-atelier class="atelier-campos"></div>
+                        <p data-error-atelier role="alert"></p>
+                        <div class="atelier-navegacion"><button type="button" class="boton-secundario"
+                                data-anterior-atelier>Anterior</button><button type="submit" class="boton-primario"
+                                data-siguiente-atelier>Siguiente</button></div>
+                    </form>
+                    <div class="vista-acciones" data-acciones-atelier></div>
+                </section>
+                <aside class="atelier-preview" aria-label="Vista previa y precio" tabindex="-1">
+                    <div class="atelier-panel atelier-boceto">
+                        <p class="sobrelinea">Boceto en tiempo real</p>
+                        <svg class="atelier-svg" viewBox="0 0 280 350" role="img"
+                            aria-label="Boceto de la prenda personalizada">
+                            <defs>
+                                <pattern id="atelier-patron-textura" width="12" height="12"
+                                    patternUnits="userSpaceOnUse">
+                                    <path d="M0 12 L12 0 M-6 6 L6 -6 M6 18 L18 6" stroke="#fff" stroke-opacity=".16"
+                                        stroke-width=".7" />
+                                </pattern>
+                            </defs>
+                            <path d="M140 17 V37 M125 17 Q140 5 155 17" fill="none" stroke="#887864"
+                                stroke-width="1.5" />
+                            <ellipse cx="140" cy="326" rx="105" ry="8" fill="#000" opacity=".24" stroke="none" />
+                            <g data-svg-capa>
+                                <path d="M111 54 Q71 115 38 311 Q140 334 242 311 Q209 115 169 54Z" fill="#B69A60"
+                                    opacity=".48" stroke="#F8F5ED" />
+                            </g>
+                            <g data-svg-velo>
+                                <path d="M124 39 Q84 53 48 235 Q95 264 140 241 Q185 264 232 235 Q196 53 156 39Z"
+                                    fill="#F8F5ED" opacity=".25" stroke="#F8F5ED" />
+                            </g>
+                            <path data-svg-falda stroke="#b7aa92" stroke-width="1.2" />
+                            <path data-svg-textura fill="url(#atelier-patron-textura)" stroke="none" />
+                            <g data-svg-sobrefalda>
+                                <path
+                                    d="M108 115 Q75 170 27 298 Q88 324 124 308 L140 120 L156 308 Q192 324 253 298 Q205 170 172 115Z"
+                                    fill="#e9cfa2" opacity=".38" stroke="#e9cfa2" />
+                            </g>
+                            <path data-svg-mangas stroke="#b7aa92" stroke-width="1.2" />
+                            <path data-svg-cuerpo stroke="#b7aa92" stroke-width="1.2" />
+                            <path data-svg-costuras fill="none" stroke="#F8F5ED" stroke-opacity=".42"
+                                stroke-width="1.2" />
+                            <g data-svg-bordado fill="none" stroke="#D6BC85" stroke-width="1.6">
+                                <path
+                                    d="M111 92 Q125 70 140 94 Q155 70 169 92 M112 100 Q140 124 168 100 M126 120 Q140 140 154 120" />
+                            </g>
+                            <g data-svg-cristales fill="#F8F5ED" stroke="none">
+                                <circle cx="116" cy="81" r="2.6" />
+                                <circle cx="164" cy="81" r="2.6" />
+                                <circle cx="125" cy="99" r="2" />
+                                <circle cx="155" cy="99" r="2" />
+                                <circle cx="140" cy="88" r="3" />
+                                <circle cx="140" cy="110" r="2.5" />
+                            </g>
+                            <g data-svg-tiara>
+                                <path d="M121 35 L118 20 L131 27 L140 14 L149 27 L162 20 L159 35Z" fill="#D6BC85"
+                                    stroke="#F8F5ED" stroke-width="1" />
+                            </g>
+                        </svg>
+                        <p data-resumen-boceto></p>
+                        <p class="nota-prototipo">Vista previa de diseño y acabados seleccionados.</p>
+                    </div>
+                    <div class="atelier-panel atelier-precio">
+                        <p class="sobrelinea">Estimación en MXN</p>
+                        <dl data-desglose-atelier></dl>
+                        <div class="atelier-total"><span>Total estimado</span><strong data-total-atelier>—</strong>
+                        </div>
+                        <p class="nota-prototipo">Los importes mostrados son estimados y pueden ajustarse según materiales, acabados y pruebas finales.</p>
+                        <section class="api-conversion" aria-label="Conversión de monedas">
+                            <h3>Conversión de referencia</h3>
+                            <label for="atelier-moneda">Moneda de destino</label>
+                            <div class="api-controles"><select id="atelier-moneda" data-moneda>
+                                    <option value="USD">USD · Dólar estadounidense</option>
+                                    <option value="EUR">EUR · Euro</option>
+                                </select><button type="button" class="boton-secundario"
+                                    data-convertir>Convertir</button></div>
+                            <p class="nota-prototipo" data-estado-moneda role="status"></p>
+                            <p data-resultado-moneda class="api-resultado" aria-live="polite"></p>
+                            <button type="button" class="boton-secundario" data-respaldo-moneda hidden>Usar última tasa
+                                guardada</button>
+                            <p class="nota-prototipo">Conversión de referencia. El importe de la
+                                cotización permanece en MXN. Convierte antes de guardar para conservar la referencia.
+                            </p>
+                        </section>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </template>
+    <template id="plantilla-citas">
+        <section class="vista-panel citas-vista">
+            <p class="sobrelinea">VELMORA / EXPERIENCIA PRIVADA</p>
+            <h1>Agenda privada</h1>
+            <p>Registra una solicitud de atención personalizada para tu próximo diseño.</p>
+            <p class="nota-prototipo">Agenda privada con atención personalizada. Para XV
+                años, registra a una persona adulta responsable. No es una cita real confirmada.</p>
+            <p data-contexto-cita class="aviso-previo" hidden></p>
+            <div class="citas-distribucion">
+                <form id="form-cita" class="citas-form">
+                    <h2>Datos de la solicitud</h2>
+                    <div class="citas-campos">
+                        <div><label for="cita-nombre">Nombre completo *</label><input id="cita-nombre" name="nombre"
+                                required maxlength="100" autocomplete="off"></div>
+                        <div><label for="cita-correo">Correo electrónico *</label><input id="cita-correo" name="correo"
+                                type="email" required maxlength="254" autocomplete="off"></div>
+                        <div><label for="cita-telefono">Teléfono (opcional)</label><input id="cita-telefono"
+                                name="telefono" type="tel" maxlength="30" autocomplete="off"></div>
+                        <div><label for="cita-servicio">Servicio *</label><select id="cita-servicio" name="servicio"
+                                required></select></div>
+                        <div><label for="cita-division">División *</label><select id="cita-division" name="division"
+                                required></select></div>
+                        <div><label for="cita-prenda">Diseño (opcional)</label><select id="cita-prenda"
+                                name="prendaId"></select></div>
+                        <div class="cita-ancho"><label for="cita-cotizacion">Cotización (opcional)</label><select
+                                id="cita-cotizacion" name="cotizacionId"></select>
+                            <p class="nota-prototipo">Puedes asociar un diseño o una cotización de tu perfil.</p>
+                        </div>
+                        <div><label for="cita-fecha">Fecha *</label><input id="cita-fecha" name="fecha" type="date"
+                                required></div>
+                        <div><label for="cita-hora">Horario *</label><select id="cita-hora" name="hora"
+                                required></select></div>
+                        <div class="cita-ancho"><label for="cita-observaciones">Observaciones
+                                (opcional)</label><textarea id="cita-observaciones" name="observaciones" maxlength="500"
+                                rows="3"></textarea></div>
+                    </div>
+                    <p data-aviso-cita role="alert" class="cita-aviso"></p>
+                    <div class="vista-acciones"><button type="submit" class="boton-primario">Registrar
+                            solicitud</button><button type="button" class="boton-secundario"
+                            data-limpiar-cita>Limpiar</button><button type="button" class="boton-secundario"
+                            data-vista="perfil" data-seccion="citas">Mis citas</button></div>
+                </form>
+                <aside class="citas-agenda" aria-labelledby="titulo-disponibilidad">
+                    <p class="sobrelinea">ATENCIÓN PERSONALIZADA</p>
+                    <h2 id="titulo-disponibilidad">Disponibilidad</h2>
+                    <p>Lunes a sábado · 10:00–18:00. Cada cita dura 60 minutos. Último inicio: 17:00.</p>
+                    <p data-agenda-estado role="status">Selecciona una fecha para consultar los horarios.</p>
+                    <div data-horarios class="citas-horarios"></div>
+                    <p class="nota-prototipo">Los horarios ocupados o pasados no se pueden seleccionar. Cancelar una
+                        cita libera su horario.</p>
+                    <div data-resumen-cita class="citas-resumen" aria-live="polite" hidden></div>
+                </aside>
+            </div>
+        </section>
+    </template>
+
+    <template id="plantilla-perfil">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Mi perfil</span></div>
+        <section class="vista-colecciones vista-perfil" aria-labelledby="titulo-perfil">
+            <div class="vista-intro">
+                <p class="sobrelinea">Experiencia privada</p>
+                <h1 id="titulo-perfil">Mi perfil</h1>
+                <p>Tu espacio personal de diseño, preferencias y seguimiento.</p>
+            </div>
+            <div class="perfil-selector">
+                <div>
+                    <p class="sobrelinea">Área personal</p>
+                    <h2 data-nombre-perfil>Sin perfil activo</h2>
+                    <p data-contacto-perfil></p>
+                    <p class="nota-prototipo">Perfiles disponibles para dar seguimiento a citas, favoritos, cotizaciones y encargos.</p>
+                </div>
+                <div class="perfil-control"><label for="selector-perfil">Cambiar perfil activo</label><select
+                        id="selector-perfil"></select>
+                    <p data-estado-perfil role="status"></p>
+                </div>
+            </div>
+            <nav class="perfil-pestanas" aria-label="Apartados de mi perfil">
+                <button type="button" data-pestana="favoritos" aria-pressed="true">Favoritos <span
+                        data-total="favoritos"></span></button>
+                <button type="button" data-pestana="cotizaciones" aria-pressed="false">Cotizaciones <span
+                        data-total="cotizaciones"></span></button>
+                <button type="button" data-pestana="citas" aria-pressed="false">Citas <span
+                        data-total="citas"></span></button>
+                <button type="button" data-pestana="encargos" aria-pressed="false">Encargos <span
+                        data-total="encargos"></span></button>
+            </nav>
+            <section class="perfil-contenido" aria-labelledby="titulo-apartado-perfil">
+                <h2 id="titulo-apartado-perfil" tabindex="-1"></h2>
+                <p data-aviso-perfil role="status"></p>
+                <div data-listado-perfil></div>
+            </section>
+        </section>
+    </template>
+    <template id="plantilla-registro-perfil">
+        <article class="registro-perfil">
+            <p class="sobrelinea" data-id></p>
+            <h3 data-titulo></h3>
+            <p data-resumen></p>
+            <details>
+                <summary>Ver detalle</summary>
+                <dl class="atributos-prenda" data-detalle-registro></dl>
+            </details>
+            <div class="vista-acciones" data-acciones></div>
+        </article>
+    </template>
+    <template id="plantilla-colecciones">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Colecciones</span></div>
+        <section class="vista-colecciones" aria-labelledby="titulo-colecciones">
+            <div class="vista-intro">
+                <p class="sobrelinea">Universo Couture</p>
+                <h1 id="titulo-colecciones">Colecciones</h1>
+                <p>Universos creativos, una misma pasión por la alta costura. Descubre nuestras propuestas por
+                    temporada.</p>
+            </div>
+            <form class="filtros-catalogo" data-filtros>
+                <div><label for="buscar-coleccion">Buscar colección</label><input id="buscar-coleccion" name="busqueda"
+                        type="search" placeholder="Nombre de la colección"></div>
+                <div><label for="division-coleccion">División</label><select id="division-coleccion" name="division">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="temporada-coleccion">Temporada</label><select id="temporada-coleccion"
+                        name="temporada">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="anio-coleccion">Año</label><select id="anio-coleccion" name="anio">
+                        <option value="">Todos</option>
+                    </select></div>
+                <div><label for="orden-coleccion">Ordenar por</label><select id="orden-coleccion" name="orden">
+                        <option value="nombre">Nombre (A–Z)</option>
+                        <option value="anio">Año (más reciente)</option>
+                    </select></div>
+                <button class="boton-secundario" type="button" data-limpiar>Limpiar filtros</button>
+            </form>
+            <p class="resultado-catalogo" role="status" aria-live="polite" data-resultados></p>
+            <div class="rejilla-catalogo" data-listado></div>
+            <div class="aviso-previo" data-vacio hidden>
+                <p data-mensaje-vacio></p><button class="enlace-visual" type="button"
+                    data-restablecer-filtros>Restablecer filtros</button>
+            </div>
+        </section>
+    </template>
+    <template id="plantilla-catalogo-division">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span data-ruta></span></div>
+        <section class="vista-colecciones" aria-labelledby="titulo-catalogo">
+            <div class="vista-intro">
+                <p class="sobrelinea" data-subtitulo></p>
+                <h1 id="titulo-catalogo" data-titulo></h1>
+                <p data-introduccion></p>
+            </div>
+            <form class="filtros-catalogo filtros-prendas" data-filtros>
+                <div class="buscar-prenda"><label for="buscar-prenda">Buscar diseño</label><input id="buscar-prenda"
+                        name="busqueda" type="search" placeholder="Nombre o código"></div>
+                <div><label for="categoria-prenda">Categoría</label><select id="categoria-prenda" name="categoria">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="material-prenda">Tejido</label><select id="material-prenda" name="material">
+                        <option value="">Todos</option>
+                    </select></div>
+                <div><label for="color-prenda">Color</label><select id="color-prenda" name="color">
+                        <option value="">Todos</option>
+                    </select></div>
+                <div><label for="silueta-prenda">Silueta</label><select id="silueta-prenda" name="silueta">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div data-campo-tematica hidden><label for="tematica-prenda">Temática XV</label><select
+                        id="tematica-prenda" name="tematica">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="coleccion-prenda">Colección</label><select id="coleccion-prenda" name="coleccionId">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="minimo-prenda">Precio mínimo (MXN)</label><input id="minimo-prenda" name="minimo"
+                        type="number" min="0" step="0.01" placeholder="Sin mínimo"></div>
+                <div><label for="maximo-prenda">Presupuesto máximo (MXN)</label><input id="maximo-prenda" name="maximo"
+                        type="number" min="0" step="0.01" placeholder="Sin máximo"></div>
+                <div><label for="orden-prenda">Ordenar por</label><select id="orden-prenda" name="orden">
+                        <option value="nombre">Nombre (A–Z)</option>
+                        <option value="nombre-desc">Nombre (Z–A)</option>
+                        <option value="precio-asc">Precio (menor a mayor)</option>
+                        <option value="precio-desc">Precio (mayor a menor)</option>
+                    </select></div>
+                <button class="boton-secundario" type="button" data-limpiar>Limpiar filtros</button>
+                <p class="error-filtros" data-error role="alert" hidden></p>
+            </form>
+            <p class="resultado-catalogo" role="status" aria-live="polite" data-resultados></p>
+            <div class="rejilla-catalogo" data-listado></div>
+            <div class="aviso-previo" data-vacio hidden>
+                <p data-mensaje-vacio></p><button class="enlace-visual" type="button"
+                    data-restablecer-filtros>Restablecer filtros</button>
+            </div>
+        </section>
+    </template>
+    <template id="plantilla-tarjeta-coleccion">
+        <article class="tarjeta-catalogo tarjeta-coleccion">
+            <img decoding="async" loading="lazy" width="600" height="400" data-imagen alt="">
+            <div class="tarjeta-catalogo-texto">
+                <p class="sobrelinea" data-division></p>
+                <h2 data-nombre></h2>
+                <p data-temporada></p>
+                <p data-cantidad></p><button class="enlace-visual" type="button" data-vista="coleccion-detalle">Ver
+                    colección <span aria-hidden="true">→</span></button>
+            </div>
+        </article>
+    </template>
+    <template id="plantilla-tarjeta-prenda">
+        <article class="tarjeta-catalogo tarjeta-prenda">
+            <img decoding="async" loading="lazy" width="420" height="560" data-imagen alt="">
+            <div class="tarjeta-catalogo-texto">
+                <p class="sobrelinea" data-division></p>
+                <h3 data-nombre></h3>
+                <p data-categoria></p>
+                <p data-coleccion></p>
+                <p data-caracteristicas></p>
+                <p data-tematica hidden></p>
+                <p class="precio-catalogo" data-precio></p>
+                <p data-disponibilidad></p><button class="enlace-visual" type="button" data-vista="prenda-detalle">Ver
+                    diseño <span aria-hidden="true">→</span></button>
+            </div>
+        </article>
+    </template>
+    <template id="plantilla-coleccion-detalle">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Colecciones / Detalle</span></div>
+        <section class="vista-colecciones"><button class="boton-secundario volver-catalogo" type="button"
+                data-vista="colecciones" data-conservar="true">← Volver a colecciones</button>
+            <div class="detalle-editorial" data-detalle><img data-imagen width="600" height="400" alt="">
+                <div>
+                    <p class="sobrelinea" data-division></p>
+                    <h1 data-nombre></h1>
+                    <p data-temporada></p>
+                    <p data-descripcion></p>
+                    <p data-inspiracion></p>
+                </div>
+            </div>
+            <p class="aviso-previo" data-vacio hidden role="status"></p>
+            <section class="seccion" data-seccion-prendas>
+                <div class="seccion-cabecera">
+                    <h2>Diseños de esta colección</h2>
+                    <p data-cantidad></p>
+                </div>
+                <div class="rejilla-catalogo" data-listado></div>
+            </section>
+        </section>
+    </template>
+    <template id="plantilla-prenda-detalle">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span>Diseño</span></div>
+        <section class="vista-colecciones"><button class="boton-secundario volver-catalogo" type="button" data-volver>←
+                Volver</button>
+            <p class="aviso-previo" data-vacio hidden role="status"></p>
+            <div class="detalle-prenda" data-detalle>
+                <div class="galeria-prenda"><img data-imagen-principal width="420" height="560" alt="">
+                    <div class="galeria-controles"><button class="boton-secundario" type="button"
+                            data-anterior>Anterior</button><span role="status" data-contador></span><button
+                            class="boton-secundario" type="button" data-siguiente>Siguiente</button></div>
+                </div>
+                <div class="detalle-prenda-texto">
+                    <p class="sobrelinea" data-division></p>
+                    <h1 data-nombre></h1>
+                    <p data-codigo></p>
+                    <p class="precio-catalogo" data-precio></p>
+                    <p data-descripcion></p>
+                    <p data-inspiracion></p>
+                    <dl class="atributos-prenda" data-atributos></dl>
+                    <div class="vista-acciones" data-acciones-prenda><button class="boton-secundario" type="button"
+                            data-favorito>Guardar favorito</button><button class="boton-primario" type="button"
+                            data-vista="atelier" data-personalizar>Personalizar</button><button class="boton-secundario"
+                            type="button" data-vista="citas" data-cita>Solicitar cita</button></div>
+                    <p class="nota-prototipo">Personalización y citas disponibles con atención privada.</p>
+                </div>
+            </div>
+        </section>
+    </template>
+    <template id="plantilla-editorial">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span data-ruta></span></div>
+        <section class="vista-colecciones vista-editorial" aria-labelledby="titulo-editorial">
+            <div class="vista-intro">
+                <p class="sobrelinea">Arte y creación</p>
+                <h1 id="titulo-editorial" data-titulo></h1>
+                <p data-introduccion></p>
+            </div>
+            <form class="filtros-catalogo filtros-editorial">
+                <div><label for="editorial-busqueda">Buscar</label><input type="search" id="editorial-busqueda"
+                        name="busqueda"></div>
+                <div><label for="editorial-categoria">Categoría</label><select id="editorial-categoria"
+                        name="categoria">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="editorial-anio">Año</label><select id="editorial-anio" name="anio">
+                        <option value="">Todos</option>
+                    </select></div>
+                <div><label for="editorial-division">División</label><select id="editorial-division" name="division">
+                        <option value="">Todas</option>
+                    </select></div>
+                <div><label for="editorial-estado">Estado</label><select id="editorial-estado" name="estado">
+                        <option value="">Todos</option>
+                    </select></div>
+                <button class="boton-secundario" type="button" data-limpiar>Limpiar filtros</button>
+            </form>
+            <p class="resultado-catalogo" role="status" data-resultados></p>
+            <div class="rejilla-catalogo" data-listado></div>
+            <div class="aviso-previo" data-vacio hidden>
+                <p data-mensaje-vacio></p><button class="enlace-visual" type="button" data-restablecer>Restablecer
+                    filtros</button>
+            </div>
+            <section class="seccion calendario-editorial" data-calendario hidden>
+                <div class="seccion-cabecera">
+                    <h2>Calendario de eventos</h2>
+                    <p>Listado cronológico de los eventos filtrados.</p>
+                </div>
+                <ol></ol>
+            </section>
+        </section>
+    </template>
+    <template id="plantilla-tarjeta-editorial">
+        <article class="tarjeta-catalogo tarjeta-editorial">
+            <img data-imagen decoding="async" loading="lazy" width="600" height="400" alt="">
+            <div class="tarjeta-catalogo-texto">
+                <p class="sobrelinea" data-etiqueta></p>
+                <h2 data-nombre></h2>
+                <p data-meta></p>
+                <p class="resumen-editorial" data-resumen></p><button class="enlace-visual" type="button"></button>
+            </div>
+        </article>
+    </template>
+    <template id="plantilla-editorial-detalle">
+        <div class="ruta"><span>VELMORA</span><span aria-hidden="true">/</span><span data-ruta></span></div>
+        <section class="vista-colecciones vista-editorial">
+            <button class="boton-secundario volver-catalogo" type="button" data-volver data-conservar="true">←
+                Volver</button>
+            <p class="aviso-previo" data-vacio hidden role="status">Este contenido ya no está disponible.</p>
+            <article class="detalle-editorial detalle-contenido" data-detalle>
+                <div class="galeria-prenda"><img data-imagen width="600" height="500" alt="">
+                    <div class="galeria-controles" data-galeria-controles hidden><button class="boton-secundario"
+                            type="button" data-anterior>Anterior</button><span role="status"
+                            data-contador></span><button class="boton-secundario" type="button"
+                            data-siguiente>Siguiente</button></div>
+                </div>
+                <div class="lectura-editorial">
+                    <p class="sobrelinea" data-etiqueta></p>
+                    <h1 data-nombre></h1>
+                    <p class="editorial-meta" data-meta></p>
+                    <p data-coleccion-editorial></p>
+                    <p class="editorial-entrada" data-descripcion></p>
+                    <div data-cuerpo></div>
+                    <section data-proceso hidden>
+                        <h2>Etapas del proceso</h2>
+                        <ol class="etapas-editorial" data-etapas></ol>
+                    </section>
+                    <a class="fuente-editorial" data-fuente hidden target="_blank" rel="noopener noreferrer">Consultar
+                        fuente (sitio externo)</a>
+                    <p data-nota-fuente></p>
+                        </div>
+            </article>
+            <section class="seccion" data-relacionados>
+                <div class="seccion-cabecera">
+                    <h2>Diseños relacionados</h2>
+                    <p data-estado-relacionados role="status"></p>
+                </div>
+                <div class="rejilla-catalogo" data-listado></div>
+            </section>
+        </section>
+    </template>
+    <template id="plantilla-datos">
+        <div class="gestion-datos">
+            <dl class="conteos-datos" data-conteos>
+                <div>
+                    <dt>Colecciones</dt>
+                    <dd data-entidad-conteo="colecciones">—</dd>
+                </div>
+                <div>
+                    <dt>Prendas</dt>
+                    <dd data-entidad-conteo="prendas">—</dd>
+                </div>
+                <div>
+                    <dt>Clientes</dt>
+                    <dd data-entidad-conteo="clientes">—</dd>
+                </div>
+                <div>
+                    <dt>Citas</dt>
+                    <dd data-entidad-conteo="citas">—</dd>
+                </div>
+                <div>
+                    <dt>Cotizaciones</dt>
+                    <dd data-entidad-conteo="cotizaciones">—</dd>
+                </div>
+                <div>
+                    <dt>Encargos</dt>
+                    <dd data-entidad-conteo="encargos">—</dd>
+                </div>
+                <div>
+                    <dt>Tecnicas</dt>
+                    <dd data-entidad-conteo="tecnicas">—</dd>
+                </div>
+                <div>
+                    <dt>Eventos</dt>
+                    <dd data-entidad-conteo="eventos">—</dd>
+                </div>
+                <div>
+                    <dt>Articulos</dt>
+                    <dd data-entidad-conteo="articulos">—</dd>
+                </div>
+                <div>
+                    <dt>Favoritos</dt>
+                    <dd data-entidad-conteo="favoritos">—</dd>
+                </div>
+            </dl>
+            <div class="vista-acciones"><button class="boton-secundario" type="button" data-exportar>Exportar
+                    JSON</button><button class="boton-secundario" type="button" data-restablecer>Restablecer
+                    datos iniciales</button></div>
+            <div class="importacion-datos"><label for="archivo-respaldo">Seleccionar respaldo JSON</label><input
+                    id="archivo-respaldo" type="file" accept=".json,application/json" data-archivo><button
+                    class="boton-secundario" type="button" data-importar>Importar respaldo</button></div>
+            <p role="status" aria-live="polite" data-mensaje></p>
+        </div>
+    </template>
+    <template id="plantilla-resumen-admin">
+        <div class="admin-indicadores">
+            <div><strong data-conteo="prendasActivas">—</strong><span>Prendas activas</span></div>
+            <div><strong data-conteo="coleccionesActivas">—</strong><span>Colecciones activas</span></div>
+            <div><strong data-conteo="citasPendientes">—</strong><span>Citas pendientes</span></div>
+            <div><strong data-conteo="encargosEnProceso">—</strong><span>Encargos en proceso</span></div>
+        </div>
+        <p class="nota-prototipo" data-guardado-admin></p>
+        <div class="admin-enlaces">
+            <div>
+                <h3>Prendas</h3>
+                <p>Alta, edición y baja segura</p><button type="button" class="boton-secundario"
+                    data-vista="admin-prendas">Abrir Prendas</button>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <p>Temporadas y divisiones</p><button type="button" class="boton-secundario"
+                    data-vista="admin-colecciones">Abrir Colecciones</button>
+            </div>
+            <div>
+                <h3>Clientes</h3>
+                <p>Perfiles registrados</p><button type="button" class="boton-secundario"
+                    data-vista="admin-clientes">Abrir Clientes</button>
+            </div>
+            <div>
+                <h3>Citas</h3>
+                <p>Solicitudes y estados</p><button type="button" class="boton-secundario"
+                    data-vista="admin-citas">Abrir Citas</button>
+            </div>
+            <div>
+                <h3>Cotizaciones</h3>
+                <p>Consulta y eliminación segura</p><button type="button" class="boton-secundario"
+                    data-vista="admin-cotizaciones">Abrir Cotizaciones</button>
+            </div>
+            <div>
+                <h3>Encargos</h3>
+                <p>Etapas y seguimiento</p><button type="button" class="boton-secundario"
+                    data-vista="admin-encargos">Abrir Encargos</button>
+            </div>
+            <div>
+                <h3>Contenido editorial</h3>
+                <p>Técnicas, eventos y artículos</p><button type="button" class="boton-secundario"
+                    data-vista="admin-contenido">Abrir Contenido editorial</button>
+            </div>
+            <div>
+                <h3>Gestión de datos</h3>
+                <p>Respaldos y restauración</p><button type="button" class="boton-secundario"
+                    data-vista="admin-datos">Abrir Gestión de datos</button>
+            </div>
+        </div>
+        <button class="boton-secundario" type="button" data-vista="volver-publica">Volver a VELMORA</button>
+    </template>
+    <template id="plantilla-fila-calendario">
+        <li><time></time>
+            <div><strong></strong>
+                <p></p>
+            </div><button type="button" class="boton-secundario">Ver evento</button>
+        </li>
+    </template>
+    <template id="plantilla-campos-prendas">
+        <div class="admin-campo" data-campo-admin="codigo" data-tipo="text">
+            <label for="admin-campo-codigo">Código</label>
+            <input id="admin-campo-codigo" aria-describedby="admin-campo-codigo-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-codigo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="nombre" data-tipo="text">
+            <label for="admin-campo-nombre">Nombre</label>
+            <input id="admin-campo-nombre" aria-describedby="admin-campo-nombre-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-nombre-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="division" data-tipo="select">
+            <label for="admin-campo-division">División</label>
+            <select id="admin-campo-division" aria-describedby="admin-campo-division-error" required>
+                <option value="">Seleccionar…</option>
+                <option value="Gala">Gala</option>
+                <option value="Novia">Novia</option>
+                <option value="XV">XV</option>
+            </select>
+            <small class="admin-error" id="admin-campo-division-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="categoria" data-tipo="text">
+            <label for="admin-campo-categoria">Categoría</label>
+            <input id="admin-campo-categoria" aria-describedby="admin-campo-categoria-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-categoria-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="coleccionId" data-tipo="referencia" data-entidad="colecciones">
+            <label for="admin-campo-coleccionId">Colección</label>
+            <select id="admin-campo-coleccionId" aria-describedby="admin-campo-coleccionId-error" required>
+                <option value="">Seleccionar…</option>
+            </select>
+            <small class="admin-error" id="admin-campo-coleccionId-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="descripcion" data-tipo="textarea">
+            <label for="admin-campo-descripcion">Descripción</label>
+            <textarea id="admin-campo-descripcion" aria-describedby="admin-campo-descripcion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-descripcion-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="inspiracion" data-tipo="textarea">
+            <label for="admin-campo-inspiracion">Inspiración</label>
+            <textarea id="admin-campo-inspiracion" aria-describedby="admin-campo-inspiracion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-inspiracion-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="material" data-tipo="text">
+            <label for="admin-campo-material">Material</label>
+            <input id="admin-campo-material" aria-describedby="admin-campo-material-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-material-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="color" data-tipo="text">
+            <label for="admin-campo-color">Color</label>
+            <input id="admin-campo-color" aria-describedby="admin-campo-color-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-color-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="silueta" data-tipo="text">
+            <label for="admin-campo-silueta">Silueta</label>
+            <input id="admin-campo-silueta" aria-describedby="admin-campo-silueta-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-silueta-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="precioBase" data-tipo="number" data-min="0.01">
+            <label for="admin-campo-precioBase">Precio base MXN</label>
+            <input id="admin-campo-precioBase" aria-describedby="admin-campo-precioBase-error" required type="number"
+                min="0.01" step="0.01">
+            <small class="admin-error" id="admin-campo-precioBase-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="imagenes" data-tipo="lista" data-min="2">
+            <label for="admin-campo-imagenes">Imágenes locales</label>
+            <textarea id="admin-campo-imagenes" aria-describedby="admin-campo-imagenes-error" required
+                rows="3"></textarea>
+            <small>Una ruta por línea; mínimo dos imágenes distintas.</small>
+            <small class="admin-error" id="admin-campo-imagenes-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="disponibilidad" data-tipo="select">
+            <label for="admin-campo-disponibilidad">Disponibilidad</label>
+            <select id="admin-campo-disponibilidad" aria-describedby="admin-campo-disponibilidad-error" required>
+                <option value="">Seleccionar…</option>
+                <option value="Disponible">Disponible</option>
+                <option value="Sobre pedido">Sobre pedido</option>
+            </select>
+            <small class="admin-error" id="admin-campo-disponibilidad-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="activo" data-tipo="boolean">
+            <label for="admin-campo-activo">Estado</label>
+            <select id="admin-campo-activo" aria-describedby="admin-campo-activo-error" required>
+                <option value="true">Activo</option>
+                <option value="false">Inactivo</option>
+            </select>
+            <small class="admin-error" id="admin-campo-activo-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="complementos" data-tipo="checks">
+            <fieldset aria-describedby="admin-campo-complementos-error">
+                <legend>Complementos compatibles</legend>
+                <label class="admin-check"><input type="checkbox" value="Bordado">Bordado</label>
+                <label class="admin-check"><input type="checkbox" value="Cristales">Cristales</label>
+                <label class="admin-check"><input type="checkbox" value="Capa">Capa</label>
+                <label class="admin-check"><input type="checkbox" value="Sobrefalda">Sobrefalda</label>
+                <label class="admin-check"><input type="checkbox" value="Tiara">Tiara</label>
+                <label class="admin-check"><input type="checkbox" value="Velo">Velo</label>
+            </fieldset>
+            <small class="admin-error" id="admin-campo-complementos-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="incluidos" data-tipo="checks">
+            <fieldset aria-describedby="admin-campo-incluidos-error">
+                <legend>Detalles incluidos</legend>
+                <label class="admin-check"><input type="checkbox" value="Bordado">Bordado</label>
+                <label class="admin-check"><input type="checkbox" value="Cristales">Cristales</label>
+                <label class="admin-check"><input type="checkbox" value="Capa">Capa</label>
+                <label class="admin-check"><input type="checkbox" value="Sobrefalda">Sobrefalda</label>
+                <label class="admin-check"><input type="checkbox" value="Tiara">Tiara</label>
+                <label class="admin-check"><input type="checkbox" value="Velo">Velo</label>
+            </fieldset>
+            <small class="admin-error" id="admin-campo-incluidos-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="cola" data-tipo="text" data-division="Novia">
+            <label for="admin-campo-cola">Tipo de cola</label>
+            <input id="admin-campo-cola" aria-describedby="admin-campo-cola-error" required type="text" maxlength="100">
+            <small class="admin-error" id="admin-campo-cola-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="escote" data-tipo="text" data-division="Novia">
+            <label for="admin-campo-escote">Escote</label>
+            <input id="admin-campo-escote" aria-describedby="admin-campo-escote-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-escote-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="tematica" data-tipo="select" data-division="XV">
+            <label for="admin-campo-tematica">Temática</label>
+            <select id="admin-campo-tematica" aria-describedby="admin-campo-tematica-error" required>
+                <option value="">Seleccionar…</option>
+                <option value="Royal Princess">Royal Princess</option>
+                <option value="Enchanted Garden">Enchanted Garden</option>
+                <option value="Celestial Dreams">Celestial Dreams</option>
+                <option value="Modern Elegance">Modern Elegance</option>
+                <option value="Herencia Mexicana">Herencia Mexicana</option>
+                <option value="Romantic Dreams">Romantic Dreams</option>
+            </select>
+            <small class="admin-error" id="admin-campo-tematica-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-campos-colecciones">
+        <div class="admin-campo" data-campo-admin="nombre" data-tipo="text">
+            <label for="admin-campo-nombre">Nombre</label>
+            <input id="admin-campo-nombre" aria-describedby="admin-campo-nombre-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-nombre-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="division" data-tipo="select">
+            <label for="admin-campo-division">División</label>
+            <select id="admin-campo-division" aria-describedby="admin-campo-division-error" required>
+                <option value="">Seleccionar…</option>
+                <option value="Gala">Gala</option>
+                <option value="Novia">Novia</option>
+                <option value="XV">XV</option>
+            </select>
+            <small class="admin-error" id="admin-campo-division-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="temporada" data-tipo="text">
+            <label for="admin-campo-temporada">Temporada</label>
+            <input id="admin-campo-temporada" aria-describedby="admin-campo-temporada-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-temporada-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="anio" data-tipo="number" data-min="1900">
+            <label for="admin-campo-anio">Año</label>
+            <input id="admin-campo-anio" aria-describedby="admin-campo-anio-error" required type="number" min="1900"
+                max="2100" step="1">
+            <small class="admin-error" id="admin-campo-anio-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="inspiracion" data-tipo="textarea">
+            <label for="admin-campo-inspiracion">Inspiración</label>
+            <textarea id="admin-campo-inspiracion" aria-describedby="admin-campo-inspiracion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-inspiracion-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="descripcion" data-tipo="textarea">
+            <label for="admin-campo-descripcion">Descripción</label>
+            <textarea id="admin-campo-descripcion" aria-describedby="admin-campo-descripcion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-descripcion-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="imagen" data-tipo="text">
+            <label for="admin-campo-imagen">Imagen local</label>
+            <input id="admin-campo-imagen" aria-describedby="admin-campo-imagen-error" required type="text"
+                maxlength="500">
+            <small>Ruta relativa dentro de recursos/imagenes/. Usa únicamente recursos autorizados.</small>
+            <small class="admin-error" id="admin-campo-imagen-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="activo" data-tipo="boolean">
+            <label for="admin-campo-activo">Estado</label>
+            <select id="admin-campo-activo" aria-describedby="admin-campo-activo-error" required>
+                <option value="true">Activo</option>
+                <option value="false">Inactivo</option>
+            </select>
+            <small class="admin-error" id="admin-campo-activo-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-campos-clientes">
+        <div class="admin-campo" data-campo-admin="nombre" data-tipo="text">
+            <label for="admin-campo-nombre">Nombre completo</label>
+            <input id="admin-campo-nombre" aria-describedby="admin-campo-nombre-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-nombre-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="correo" data-tipo="email">
+            <label for="admin-campo-correo">Correo electrónico</label>
+            <input id="admin-campo-correo" aria-describedby="admin-campo-correo-error" required type="email"
+                maxlength="254">
+            <small class="admin-error" id="admin-campo-correo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="telefono" data-tipo="tel">
+            <label for="admin-campo-telefono">Teléfono opcional</label>
+            <input id="admin-campo-telefono" aria-describedby="admin-campo-telefono-error" type="tel" maxlength="30">
+            <small class="admin-error" id="admin-campo-telefono-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="pais" data-tipo="text">
+            <label for="admin-campo-pais">País</label>
+            <input id="admin-campo-pais" aria-describedby="admin-campo-pais-error" type="text" maxlength="100">
+            <small class="admin-error" id="admin-campo-pais-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-campos-tecnicas">
+        <div class="admin-campo" data-campo-admin="titulo" data-tipo="text">
+            <label for="admin-campo-titulo">Título</label>
+            <input id="admin-campo-titulo" aria-describedby="admin-campo-titulo-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-titulo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="categoria" data-tipo="text">
+            <label for="admin-campo-categoria">Categoría</label>
+            <input id="admin-campo-categoria" aria-describedby="admin-campo-categoria-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-categoria-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="descripcion" data-tipo="textarea">
+            <label for="admin-campo-descripcion">Descripción</label>
+            <textarea id="admin-campo-descripcion" aria-describedby="admin-campo-descripcion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-descripcion-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="imagen" data-tipo="text">
+            <label for="admin-campo-imagen">Imagen local</label>
+            <input id="admin-campo-imagen" aria-describedby="admin-campo-imagen-error" required type="text"
+                maxlength="500">
+            <small>Ruta relativa dentro de recursos/imagenes/. Usa únicamente recursos autorizados.</small>
+            <small class="admin-error" id="admin-campo-imagen-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="etapas" data-tipo="lista" data-min="1">
+            <label for="admin-campo-etapas">Etapas del proceso</label>
+            <textarea id="admin-campo-etapas" aria-describedby="admin-campo-etapas-error" required rows="3"></textarea>
+            <small>Una etapa por línea.</small>
+            <small class="admin-error" id="admin-campo-etapas-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="prendaIds" data-tipo="lista" data-min="1">
+            <label for="admin-campo-prendaIds">IDs de prendas relacionadas</label>
+            <textarea id="admin-campo-prendaIds" aria-describedby="admin-campo-prendaIds-error" required
+                rows="3"></textarea>
+            <small>Un ID por línea.</small>
+            <small class="admin-error" id="admin-campo-prendaIds-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-campos-eventos">
+        <div class="admin-campo" data-campo-admin="titulo" data-tipo="text">
+            <label for="admin-campo-titulo">Título</label>
+            <input id="admin-campo-titulo" aria-describedby="admin-campo-titulo-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-titulo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="fecha" data-tipo="date">
+            <label for="admin-campo-fecha">Fecha</label>
+            <input id="admin-campo-fecha" aria-describedby="admin-campo-fecha-error" required type="date">
+            <small class="admin-error" id="admin-campo-fecha-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="lugar" data-tipo="text">
+            <label for="admin-campo-lugar">Lugar</label>
+            <input id="admin-campo-lugar" aria-describedby="admin-campo-lugar-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-lugar-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="coleccionId" data-tipo="referencia" data-entidad="colecciones">
+            <label for="admin-campo-coleccionId">Colección</label>
+            <select id="admin-campo-coleccionId" aria-describedby="admin-campo-coleccionId-error" required>
+                <option value="">Seleccionar…</option>
+            </select>
+            <small class="admin-error" id="admin-campo-coleccionId-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="descripcion" data-tipo="textarea">
+            <label for="admin-campo-descripcion">Descripción</label>
+            <textarea id="admin-campo-descripcion" aria-describedby="admin-campo-descripcion-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-descripcion-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="imagen" data-tipo="text">
+            <label for="admin-campo-imagen">Imagen local</label>
+            <input id="admin-campo-imagen" aria-describedby="admin-campo-imagen-error" required type="text"
+                maxlength="500">
+            <small>Ruta relativa dentro de recursos/imagenes/. Usa únicamente recursos autorizados.</small>
+            <small class="admin-error" id="admin-campo-imagen-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="imagenes" data-tipo="lista" data-min="1">
+            <label for="admin-campo-imagenes">Galería de imágenes</label>
+            <textarea id="admin-campo-imagenes" aria-describedby="admin-campo-imagenes-error" required
+                rows="3"></textarea>
+            <small>Una ruta local por línea.</small>
+            <small class="admin-error" id="admin-campo-imagenes-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="prendaIds" data-tipo="lista" data-min="1">
+            <label for="admin-campo-prendaIds">IDs de prendas en orden</label>
+            <textarea id="admin-campo-prendaIds" aria-describedby="admin-campo-prendaIds-error" required
+                rows="3"></textarea>
+            <small>Un ID por línea; deben pertenecer a la colección.</small>
+            <small class="admin-error" id="admin-campo-prendaIds-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-campos-articulos">
+        <div class="admin-campo" data-campo-admin="titulo" data-tipo="text">
+            <label for="admin-campo-titulo">Título</label>
+            <input id="admin-campo-titulo" aria-describedby="admin-campo-titulo-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-titulo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="autor" data-tipo="text">
+            <label for="admin-campo-autor">Autor</label>
+            <input id="admin-campo-autor" aria-describedby="admin-campo-autor-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-autor-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="fecha" data-tipo="date">
+            <label for="admin-campo-fecha">Fecha</label>
+            <input id="admin-campo-fecha" aria-describedby="admin-campo-fecha-error" required type="date">
+            <small class="admin-error" id="admin-campo-fecha-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="categoria" data-tipo="text">
+            <label for="admin-campo-categoria">Categoría</label>
+            <input id="admin-campo-categoria" aria-describedby="admin-campo-categoria-error" required type="text"
+                maxlength="100">
+            <small class="admin-error" id="admin-campo-categoria-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="resumen" data-tipo="textarea">
+            <label for="admin-campo-resumen">Resumen</label>
+            <textarea id="admin-campo-resumen" aria-describedby="admin-campo-resumen-error" required rows="3"
+                maxlength="1500"></textarea>
+            <small class="admin-error" id="admin-campo-resumen-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="cuerpo" data-tipo="textarea">
+            <label for="admin-campo-cuerpo">Cuerpo</label>
+            <textarea id="admin-campo-cuerpo" aria-describedby="admin-campo-cuerpo-error" required rows="6"
+                maxlength="20000"></textarea>
+            <small class="admin-error" id="admin-campo-cuerpo-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="imagen" data-tipo="text">
+            <label for="admin-campo-imagen">Imagen local</label>
+            <input id="admin-campo-imagen" aria-describedby="admin-campo-imagen-error" required type="text"
+                maxlength="500">
+            <small>Ruta relativa dentro de recursos/imagenes/. Usa únicamente recursos autorizados.</small>
+            <small class="admin-error" id="admin-campo-imagen-error"></small>
+        </div>
+        <div class="admin-campo" data-campo-admin="fuente" data-tipo="url">
+            <label for="admin-campo-fuente">Fuente HTTP/HTTPS (opcional)</label>
+            <input id="admin-campo-fuente" aria-describedby="admin-campo-fuente-error" type="url" maxlength="500">
+            <small class="admin-error" id="admin-campo-fuente-error"></small>
+        </div>
+        <div class="admin-campo admin-ancho" data-campo-admin="prendaIds" data-tipo="lista" data-min="0">
+            <label for="admin-campo-prendaIds">IDs de prendas relacionadas</label>
+            <textarea id="admin-campo-prendaIds" aria-describedby="admin-campo-prendaIds-error" rows="3"></textarea>
+            <small>Un ID por línea, opcional.</small>
+            <small class="admin-error" id="admin-campo-prendaIds-error"></small>
+        </div>
+    </template>
+    <template id="plantilla-formulario-admin">
+        <form class="admin-form" novalidate>
+            <h2></h2>
+            <p class="nota-prototipo" data-modo hidden></p>
+            <div class="admin-form-grid"></div>
+            <p class="admin-mensaje" role="alert"></p>
+            <div class="admin-acciones">
+                <button type="submit" class="boton-primario" data-guardar>Guardar</button>
+                <button type="button" class="boton-secundario" data-limpiar-admin>Limpiar</button>
+                <button type="button" class="boton-secundario" data-cancelar-admin>Cancelar</button>
+            </div>
+        </form>
+    </template>
+    <template id="plantilla-nuevo-encargo">
+        <form class="admin-form">
+            <h2>Nuevo encargo</h2>
+            <label for="admin-cotizacion">Cotización sin encargo</label>
+            <select id="admin-cotizacion" required>
+                <option value="">Seleccionar…</option>
+            </select>
+            <label for="admin-entrega">Fecha estimada de entrega</label>
+            <input id="admin-entrega" type="date" required>
+            <p class="admin-error" role="alert"></p>
+            <button type="submit" class="boton-primario">Guardar</button>
+            <button type="button" class="boton-secundario" data-limpiar-encargo>Limpiar</button>
+            <button type="button" class="boton-secundario" data-cancelar-encargo>Cancelar</button>
+        </form>
+    </template>
+    <template id="plantilla-medidas-atelier">
+        <div class="atelier-medidas">
+            <div class="atelier-campo"><label for="atelier-pecho">Busto / pecho (cm)</label><input id="atelier-pecho"
+                    data-medida="pecho" type="number" min="30" max="250" step="any" required></div>
+            <div class="atelier-campo"><label for="atelier-cintura">Cintura (cm)</label><input id="atelier-cintura"
+                    data-medida="cintura" type="number" min="30" max="250" step="any" required></div>
+            <div class="atelier-campo"><label for="atelier-cadera">Cadera (cm)</label><input id="atelier-cadera"
+                    data-medida="cadera" type="number" min="30" max="250" step="any" required></div>
+            <div class="atelier-campo"><label for="atelier-estatura">Estatura (cm)</label><input id="atelier-estatura"
+                    data-medida="estatura" type="number" min="80" max="230" step="any" required></div>
+        </div>
+        <p class="nota-prototipo">Introduce medidas completas de la clienta adulta.</p>
+    </template>
+    <template id="plantilla-accion"><button class="boton-secundario" type="button"></button></template>
+    <script>
+        if (location.protocol === 'file:') {
+            const aviso = document.createElement('div');
+            aviso.className = 'aviso-servidor';
+            aviso.setAttribute('role', 'alert');
+            aviso.textContent = 'Abre VELMORA con INICIAR_VELMORA.bat, Live Server o XAMPP. Los módulos JavaScript necesitan una dirección http:// o https://; el menú no funciona desde file://.';
+            document.querySelector('#contenido').prepend(aviso);
+            document.querySelector('#abrir-menu').disabled = true;
+        } else {
+            const modulo = document.createElement('script');
+            modulo.type = 'module';
+            modulo.src = 'js/app.js';
+            document.body.append(modulo);
+        }
+    </script>
+</body>
+
+</html>

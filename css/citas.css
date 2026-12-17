@@ -1,0 +1,117 @@
+.citas-distribucion {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+    margin-top: 1.5rem;
+}
+
+.citas-form,
+.citas-agenda {
+    background: #1b1b1b;
+    border: 1px solid #433a2d;
+    padding: clamp(1rem, 2vw, 1.8rem);
+    min-width: 0;
+}
+
+.citas-form h2,
+.citas-agenda h2 {
+    margin: 0 0 1rem;
+}
+
+.citas-campos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.citas-campos label {
+    display: block;
+    margin-bottom: .35rem;
+    color: #f8f5ed;
+    font-size: .88rem;
+}
+
+.citas-campos input,
+.citas-campos select,
+.citas-campos textarea {
+    width: 100%;
+    min-width: 0;
+    color: #f8f5ed;
+    background: #101010;
+    border: 1px solid #74654e;
+    border-radius: 3px;
+    padding: .7rem;
+    font: inherit;
+    color-scheme: dark;
+}
+
+.citas-campos textarea {
+    resize: vertical;
+}
+
+.cita-ancho {
+    grid-column: 1/-1;
+}
+
+.cita-aviso {
+    color: #f1bcab;
+    overflow-wrap: anywhere;
+}
+
+.citas-horarios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+    margin: 1rem 0;
+}
+
+.citas-horarios button {
+    min-width: 0;
+    padding: .6rem .2rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.citas-horarios button[aria-pressed="true"] {
+    border-color: #e2c98f;
+    background: #51452e;
+    color: #fff5de;
+}
+
+.citas-horarios button:disabled {
+    color: #b7b2a7;
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+.citas-resumen {
+    border-top: 1px solid #74654e;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.citas-resumen p {
+    margin: .5rem 0;
+}
+
+.citas-vista [hidden] {
+    display: none !important;
+}
+
+@media(max-width:850px) {
+    .citas-distribucion {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media(max-width:520px) {
+    .citas-campos {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .citas-form .vista-acciones {
+        flex-wrap: wrap;
+    }
+}
