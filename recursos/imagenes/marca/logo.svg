@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">VELMORA Luxury Fashion House</title>
+  <desc id="descripcion">Monograma V dorado champagne con el nombre VELMORA en marfil.</desc>
+  <g stroke="#B69A60" fill="none" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M135 12H150 M190 12H205 M142 12L170 73L198 12"/>
+    <path d="M151 12L170 54L189 12" stroke-width=".65"/>
+    <path d="M141 80H199" stroke-width=".6"/>
+  </g>
+  <text x="170" y="108" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="29" letter-spacing="9" fill="#F8F5ED">VELMORA</text>
+  <text x="170" y="129" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="8" letter-spacing="4" fill="#B69A60">LUXURY FASHION HOUSE</text>
+</svg>
